@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <!-- Decorative circles -->
+    <View
+        android:layout_width="74dp"
+        android:layout_height="74dp"
+        android:layout_marginStart="72dp"
+        android:layout_marginTop="210dp"
+        android:background="@drawable/bg_fab"
+        android:backgroundTint="#5F27FF"
+        android:alpha="0.3" />
+
+    <View
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="end"
+        android:layout_marginEnd="-18dp"
+        android:layout_marginTop="232dp"
+        android:background="@drawable/bg_fab"
+        android:backgroundTint="#7C46F0"
+        android:alpha="0.3" />
+
+    <View
+        android:layout_width="118dp"
+        android:layout_height="118dp"
+        android:layout_gravity="end"
+        android:layout_marginEnd="-47dp"
+        android:layout_marginTop="331dp"
+        android:background="@drawable/bg_fab"
+        android:backgroundTint="#ECF046"
+        android:alpha="0.3" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="22dp"
+            android:paddingTop="28dp">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_back"
+                android:contentDescription="@string/content_description_back" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="@string/screen_today_tasks"
+                android:textColor="@color/colorTextPrimary"
+                android:textSize="19sp"
+                android:fontFamily="@font/lexend_deca_semibold" />
+
+            <FrameLayout
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_notification"
+                    android:contentDescription="@string/content_description_notification" />
+
+                <View
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:layout_gravity="end|top"
+                    android:background="@drawable/bg_notification_dot" />
+
+            </FrameLayout>
+
+        </RelativeLayout>
+
+        <!-- Date Selector -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvDates"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:clipToPadding="false"
+            android:paddingHorizontal="4dp"
+            android:orientation="horizontal" />
+
+        <!-- Filter Tabs -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scrollbars="none"
+            android:paddingHorizontal="22dp">
+
+            <LinearLayout
+                android:id="@+id/filterContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/filterAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingHorizontal="20dp"
+                    android:text="@string/tab_all"
+                    android:textColor="@color/colorTextWhite"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/lexend_deca_semibold"
+                    android:background="@drawable/bg_filter_active" />
+
+                <TextView
+                    android:id="@+id/filterTodo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingHorizontal="20dp"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/tab_todo"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/lexend_deca"
+                    android:background="@drawable/bg_filter_inactive" />
+
+                <TextView
+                    android:id="@+id/filterInProgress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingHorizontal="20dp"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/tab_in_progress"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/lexend_deca"
+                    android:background="@drawable/bg_filter_inactive" />
+
+                <TextView
+                    android:id="@+id/filterCompleted"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingHorizontal="20dp"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/tab_completed"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/lexend_deca"
+                    android:background="@drawable/bg_filter_inactive" />
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+        <!-- Tasks List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvTasks"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="16dp"
+            android:clipToPadding="false"
+            android:paddingHorizontal="22dp"
+            android:paddingBottom="80dp" />
+
+        <!-- Empty state -->
+        <TextView
+            android:id="@+id/tvEmpty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/no_tasks"
+            android:textColor="@color/colorTextSecondary"
+            android:textSize="14sp"
+            android:fontFamily="@font/lexend_deca"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</FrameLayout>

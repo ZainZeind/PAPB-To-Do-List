@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccentBlue">#46BCF0</color>
+    <color name="colorAccentGreen">#46F07F</color>
+    <color name="colorAccentOrange">#F0B646</color>
+    <color name="colorAccentPurple">#7C46F0</color>
+    <color name="colorAccentViolet">#AB93FF</color>
+    <color name="colorAccentYellow">#ECF046</color>
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorBadgeOrange">#FF9141</color>
+    <color name="colorBadgePink">#F478B8</color>
+    <color name="colorBadgePurple">#9160F4</color>
+    <color name="colorBadgeYellow">#FFD02D</color>
+    <color name="colorBgBlue">#E6F3FF</color>
+    <color name="colorBgLightBlue">#E3F2FF</color>
+    <color name="colorBgOrange">#FFE6D4</color>
+    <color name="colorBgPink">#FFE4F2</color>
+    <color name="colorBgPurple">#EDE8FF</color>
+    <color name="colorBgYellow">#FFF5D4</color>
+    <color name="colorCalendarBg">#FFFFFF</color>
+    <color name="colorCardShadow">#0A000000</color>
+    <color name="colorDivider">#F0EEF8</color>
+    <color name="colorPrimary">#5F33E1</color>
+    <color name="colorPrimaryDark">#4A22C9</color>
+    <color name="colorPrimaryLight">#EDE8FF</color>
+    <color name="colorPrimaryLighter">#F5F0FF</color>
+    <color name="colorProgressBlue">#0087FF</color>
+    <color name="colorProgressOrange">#FF7D53</color>
+    <color name="colorProgressTrack">#FFFFFF</color>
+    <color name="colorStatusDone">#5F33E1</color>
+    <color name="colorStatusDoneBg">#EDE8FF</color>
+    <color name="colorStatusInProgress">#FF7D53</color>
+    <color name="colorStatusInProgressBg">#FFE8E1</color>
+    <color name="colorStatusTodo">#0087FF</color>
+    <color name="colorStatusTodoBg">#E3F2FF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorTextPrimary">#24252C</color>
+    <color name="colorTextSecondary">#6E6A7C</color>
+    <color name="colorTextWhite">#FFFFFF</color>
+    <dimen name="avatar_lg">46dp</dimen>
+    <dimen name="avatar_md">44dp</dimen>
+    <dimen name="avatar_sm">34dp</dimen>
+    <dimen name="banner_height">146dp</dimen>
+    <dimen name="bottom_nav_height">60dp</dimen>
+    <dimen name="card_height">66dp</dimen>
+    <dimen name="date_card_height">84dp</dimen>
+    <dimen name="date_card_width">64dp</dimen>
+    <dimen name="fab_size">44dp</dimen>
+    <dimen name="icon_lg">24dp</dimen>
+    <dimen name="icon_md">20dp</dimen>
+    <dimen name="icon_sm">14dp</dimen>
+    <dimen name="icon_xl">34dp</dimen>
+    <dimen name="progress_bar_height">6dp</dimen>
+    <dimen name="progress_circle_size">76dp</dimen>
+    <dimen name="progress_circle_small">42dp</dimen>
+    <dimen name="radius_lg">19dp</dimen>
+    <dimen name="radius_md">15dp</dimen>
+    <dimen name="radius_pill">28dp</dimen>
+    <dimen name="radius_sm">7dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+    <dimen name="spacing_lg">22dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+    <dimen name="task_card_height">94dp</dimen>
+    <dimen name="text_lg">19sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_sm">11sp</dimen>
+    <dimen name="text_xl">24sp</dimen>
+    <dimen name="text_xs">9sp</dimen>
+    <string name="app_name">Task Manager</string>
+    <string name="banner_title">Your today\'s task\nalmost done!</string>
+    <string name="btn_add_project">Add Project</string>
+    <string name="btn_change_logo">Change Logo</string>
+    <string name="btn_lets_start">Let\'s Start</string>
+    <string name="btn_view_task">View Task</string>
+    <string name="content_description_back">Back</string>
+    <string name="content_description_notification">Notifications</string>
+    <string name="content_description_profile">Profile picture</string>
+    <string name="default_completion">85%</string>
+    <string name="default_username">Zain Zaidan</string>
+    <string name="group_health">Health &amp; Fitness</string>
+    <string name="group_office">Office Project</string>
+    <string name="group_personal">Personal Project</string>
+    <string name="group_study">Daily Study</string>
+    <string name="hello_greeting">Hello!</string>
+    <string name="hint_description">Enter project description</string>
+    <string name="hint_project_name">Enter project name</string>
+    <string name="hint_select_date">Select date</string>
+    <string name="hint_select_group">Select group</string>
+    <string name="label_description">Description</string>
+    <string name="label_end_date">End Date</string>
+    <string name="label_project_name">Project Name</string>
+    <string name="label_start_date">Start Date</string>
+    <string name="label_task_group">Task Group</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_groups">Groups</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="no_projects">No projects yet</string>
+    <string name="no_tasks">No tasks for today</string>
+    <string name="screen_add_project">Add Project</string>
+    <string name="screen_today_tasks">Today\'s Tasks</string>
+    <string name="section_in_progress">In Progress</string>
+    <string name="section_task_groups">Task Groups</string>
+    <string name="splash_subtitle">This productive tool is designed to help\nyou better manage your task\nproject-wise conveniently!</string>
+    <string name="splash_title">Task Management &amp;\nTo-Do List</string>
+    <string name="status_done">Done</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_todo">To-do</string>
+    <string name="tab_all">All</string>
+    <string name="tab_completed">Completed</string>
+    <string name="tab_in_progress">In Progress</string>
+    <string name="tab_todo">To do</string>
+    <string name="tasks_count">%d Tasks</string>
+    <style name="TextStyle.Caption" parent="">
+        <item name="android:fontFamily">@font/lexend_deca</item>
+        <item name="android:textColor">@color/colorTextSecondary</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+    <style name="TextStyle.Subtitle" parent="">
+        <item name="android:fontFamily">@font/lexend_deca</item>
+        <item name="android:textColor">@color/colorTextSecondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextStyle.Title" parent="">
+        <item name="android:fontFamily">@font/lexend_deca</item>
+        <item name="android:textColor">@color/colorTextPrimary</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.TodoList" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/colorTextWhite</item>
+        <item name="colorSecondary">@color/colorPrimary</item>
+        <item name="colorOnSecondary">@color/colorTextWhite</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">@font/lexend_deca</item>
+    </style>
+    <style name="Theme.TodoList.Splash" parent="Theme.TodoList">
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Widget.TodoList.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/lexend_deca</item>
+    </style>
+    <style name="Widget.TodoList.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/colorTextWhite</item>
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:fontFamily">@font/lexend_deca</item>
+    </style>
+    <style name="Widget.TodoList.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">15dp</item>
+        <item name="cardBackgroundColor">@color/colorSurface</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+</resources>

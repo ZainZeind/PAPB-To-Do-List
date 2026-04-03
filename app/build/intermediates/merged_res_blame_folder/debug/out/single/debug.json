@@ -1,0 +1,186 @@
+[
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_fab.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_fab.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_date_selected.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_date_selected.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/layout_item_task.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_home.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_heart.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_heart.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/layout_fragment_tasks.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/layout/fragment_tasks.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_back.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_book.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_book.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_badge.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_notification.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/layout_activity_main.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_calendar.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_date_normal.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_date_normal.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/layout_item_in_progress.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/layout/item_in_progress.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/font_lexend_deca.ttf.flat",
+        "source": "com.zain.todolist.app-main-49:/font/lexend_deca.ttf"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/layout_fragment_home.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_home_indicator.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_home_indicator.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_banner.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_banner.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/font_lexend_deca_semibold.ttf.flat",
+        "source": "com.zain.todolist.app-main-49:/font/lexend_deca_semibold.ttf"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_filter_inactive.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_filter_inactive.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/layout_item_task_group.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/layout/item_task_group.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_dropdown.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_dropdown.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_groups.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_groups.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_clock.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/layout_activity_add_project.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/layout/activity_add_project.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_person.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_progress_track.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_progress_track.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_card_rounded.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_card_rounded.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_profile_nav.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_profile_nav.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_filter_active.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_filter_active.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_briefcase.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_briefcase.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_button_outlined.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_button_outlined.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_arrow_right.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/layout_activity_splash.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_progress_circle.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_progress_circle.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/layout_item_date_selector.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/layout/item_date_selector.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_add.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_notification_dot.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_notification_dot.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_input_field.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_bg_button_primary.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/drawable_ic_more.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/drawable/ic_more.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-merged_res-47:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.zain.todolist.app-main-49:/menu/bottom_nav_menu.xml"
+    }
+]

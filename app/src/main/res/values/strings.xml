@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Task Manager</string>
+
+    <!-- Splash -->
+    <string name="splash_title">Task Management &amp;\nTo-Do List</string>
+    <string name="splash_subtitle">This productive tool is designed to help\nyou better manage your task\nproject-wise conveniently!</string>
+    <string name="btn_lets_start">Let\'s Start</string>
+
+    <!-- Home -->
+    <string name="hello_greeting">Hello!</string>
+    <string name="banner_title">Your today\'s task\nalmost done!</string>
+    <string name="btn_view_task">View Task</string>
+    <string name="section_in_progress">In Progress</string>
+    <string name="section_task_groups">Task Groups</string>
+    <string name="tasks_count">%d Tasks</string>
+
+    <!-- Tasks -->
+    <string name="screen_today_tasks">Today\'s Tasks</string>
+    <string name="tab_all">All</string>
+    <string name="tab_todo">To do</string>
+    <string name="tab_in_progress">In Progress</string>
+    <string name="tab_completed">Completed</string>
+
+    <!-- Status Labels -->
+    <string name="status_todo">To-do</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_done">Done</string>
+
+    <!-- Add Project -->
+    <string name="screen_add_project">Add Project</string>
+    <string name="label_task_group">Task Group</string>
+    <string name="label_project_name">Project Name</string>
+    <string name="label_description">Description</string>
+    <string name="label_start_date">Start Date</string>
+    <string name="label_end_date">End Date</string>
+    <string name="btn_add_project">Add Project</string>
+    <string name="btn_change_logo">Change Logo</string>
+
+    <!-- Hints -->
+    <string name="hint_project_name">Enter project name</string>
+    <string name="hint_description">Enter project description</string>
+    <string name="hint_select_date">Select date</string>
+    <string name="hint_select_group">Select group</string>
+
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_groups">Groups</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- User -->
+    <string name="default_username">Zain Zaidan</string>
+    <string name="default_completion">85%</string>
+
+    <!-- Sample Groups -->
+    <string name="group_office">Office Project</string>
+    <string name="group_personal">Personal Project</string>
+    <string name="group_study">Daily Study</string>
+    <string name="group_health">Health &amp; Fitness</string>
+
+    <!-- Misc -->
+    <string name="content_description_profile">Profile picture</string>
+    <string name="content_description_notification">Notifications</string>
+    <string name="content_description_back">Back</string>
+    <string name="no_tasks">No tasks for today</string>
+    <string name="no_projects">No projects yet</string>
+</resources>

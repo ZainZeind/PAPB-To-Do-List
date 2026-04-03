@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Margins & Padding -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">22dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+
+    <!-- Corner Radius -->
+    <dimen name="radius_sm">7dp</dimen>
+    <dimen name="radius_md">15dp</dimen>
+    <dimen name="radius_lg">19dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+    <dimen name="radius_pill">28dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_xs">9sp</dimen>
+    <dimen name="text_sm">11sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_lg">19sp</dimen>
+    <dimen name="text_xl">24sp</dimen>
+
+    <!-- Component Sizes -->
+    <dimen name="icon_sm">14dp</dimen>
+    <dimen name="icon_md">20dp</dimen>
+    <dimen name="icon_lg">24dp</dimen>
+    <dimen name="icon_xl">34dp</dimen>
+    <dimen name="avatar_sm">34dp</dimen>
+    <dimen name="avatar_md">44dp</dimen>
+    <dimen name="avatar_lg">46dp</dimen>
+    <dimen name="fab_size">44dp</dimen>
+    <dimen name="progress_circle_size">76dp</dimen>
+    <dimen name="progress_circle_small">42dp</dimen>
+    <dimen name="card_height">66dp</dimen>
+    <dimen name="task_card_height">94dp</dimen>
+    <dimen name="date_card_width">64dp</dimen>
+    <dimen name="date_card_height">84dp</dimen>
+    <dimen name="banner_height">146dp</dimen>
+    <dimen name="bottom_nav_height">60dp</dimen>
+    <dimen name="progress_bar_height">6dp</dimen>
+</resources>

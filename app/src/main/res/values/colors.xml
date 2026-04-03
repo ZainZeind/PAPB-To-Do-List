@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="colorPrimary">#5F33E1</color>
+    <color name="colorPrimaryDark">#4A22C9</color>
+    <color name="colorPrimaryLight">#EDE8FF</color>
+    <color name="colorPrimaryLighter">#F5F0FF</color>
+
+    <!-- Text Colors -->
+    <color name="colorTextPrimary">#24252C</color>
+    <color name="colorTextSecondary">#6E6A7C</color>
+    <color name="colorTextWhite">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="colorStatusTodo">#0087FF</color>
+    <color name="colorStatusTodoBg">#E3F2FF</color>
+    <color name="colorStatusInProgress">#FF7D53</color>
+    <color name="colorStatusInProgressBg">#FFE8E1</color>
+    <color name="colorStatusDone">#5F33E1</color>
+    <color name="colorStatusDoneBg">#EDE8FF</color>
+
+    <!-- Accent Colors -->
+    <color name="colorAccentBlue">#46BCF0</color>
+    <color name="colorAccentGreen">#46F07F</color>
+    <color name="colorAccentYellow">#ECF046</color>
+    <color name="colorAccentOrange">#F0B646</color>
+    <color name="colorAccentPurple">#7C46F0</color>
+
+    <!-- Progress Colors -->
+    <color name="colorProgressBlue">#0087FF</color>
+    <color name="colorProgressOrange">#FF7D53</color>
+    <color name="colorProgressTrack">#FFFFFF</color>
+
+    <!-- Background Colors for icons/badges -->
+    <color name="colorBgPink">#FFE4F2</color>
+    <color name="colorBgPurple">#EDE8FF</color>
+    <color name="colorBgOrange">#FFE6D4</color>
+    <color name="colorBgYellow">#FFF5D4</color>
+    <color name="colorBgBlue">#E6F3FF</color>
+    <color name="colorBgLightBlue">#E3F2FF</color>
+
+    <!-- Task Group Badge Colors -->
+    <color name="colorBadgePink">#F478B8</color>
+    <color name="colorBadgePurple">#9160F4</color>
+    <color name="colorBadgeOrange">#FF9141</color>
+    <color name="colorBadgeYellow">#FFD02D</color>
+
+    <!-- Card & Surface Colors -->
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorCardShadow">#0A000000</color>
+
+    <!-- Misc -->
+    <color name="colorAccentViolet">#AB93FF</color>
+    <color name="colorDivider">#F0EEF8</color>
+    <color name="colorCalendarBg">#FFFFFF</color>
+</resources>

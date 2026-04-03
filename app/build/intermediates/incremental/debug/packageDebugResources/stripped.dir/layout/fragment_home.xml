@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:fillViewport="true">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Decorative circles -->
+        <View
+            android:layout_width="74dp"
+            android:layout_height="74dp"
+            android:layout_marginStart="72dp"
+            android:layout_marginTop="210dp"
+            android:background="@drawable/bg_fab"
+            android:backgroundTint="#5F27FF"
+            android:alpha="0.4" />
+
+        <View
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="end"
+            android:layout_marginEnd="-18dp"
+            android:layout_marginTop="232dp"
+            android:background="@drawable/bg_fab"
+            android:backgroundTint="#7C46F0"
+            android:alpha="0.4" />
+
+        <View
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_marginStart="-29dp"
+            android:layout_marginTop="540dp"
+            android:background="@drawable/bg_fab"
+            android:backgroundTint="#46BCF0"
+            android:alpha="0.4" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="80dp">
+
+            <!-- Header -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="22dp"
+                android:paddingTop="28dp">
+
+                <!-- Profile avatar -->
+                <ImageView
+                    android:id="@+id/imgProfile"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:background="@drawable/bg_fab"
+                    android:backgroundTint="#EDE8FF"
+                    android:src="@drawable/ic_profile_nav"
+                    android:padding="10dp"
+                    android:contentDescription="@string/content_description_profile" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/imgProfile"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="16dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/hello_greeting"
+                        android:textColor="@color/colorTextPrimary"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/lexend_deca" />
+
+                    <TextView
+                        android:id="@+id/tvUsername"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/default_username"
+                        android:textColor="@color/colorTextPrimary"
+                        android:textSize="19sp"
+                        android:fontFamily="@font/lexend_deca_semibold" />
+
+                </LinearLayout>
+
+                <!-- Notification bell -->
+                <FrameLayout
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_notification"
+                        android:contentDescription="@string/content_description_notification" />
+
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="8dp"
+                        android:layout_gravity="end|top"
+                        android:background="@drawable/bg_notification_dot" />
+
+                </FrameLayout>
+
+            </RelativeLayout>
+
+            <!-- Progress Banner -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/bannerCard"
+                android:layout_width="match_parent"
+                android:layout_height="146dp"
+                android:layout_marginHorizontal="22dp"
+                android:layout_marginTop="24dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:elevation="4dp"
+                android:outlineProvider="background">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_banner"
+                    android:padding="22dp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/banner_title"
+                            android:textColor="@color/colorTextWhite"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/lexend_deca" />
+
+                        <TextView
+                            android:id="@+id/btnViewTask"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:layout_marginTop="12dp"
+                            android:gravity="center"
+                            android:paddingHorizontal="20dp"
+                            android:text="@string/btn_view_task"
+                            android:textColor="@color/colorPrimary"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/lexend_deca_semibold"
+                            android:background="@drawable/bg_card_rounded" />
+
+                    </LinearLayout>
+
+                    <!-- Circular Progress -->
+                    <FrameLayout
+                        android:layout_width="76dp"
+                        android:layout_height="76dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true">
+
+                        <com.zain.todolist.ui.widget.CircularProgressView
+                            android:id="@+id/circularProgress"
+                            android:layout_width="76dp"
+                            android:layout_height="76dp" />
+
+                    </FrameLayout>
+
+                </RelativeLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- In Progress Section -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="22dp"
+                android:layout_marginTop="20dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/section_in_progress"
+                    android:textColor="@color/colorTextPrimary"
+                    android:textSize="19sp"
+                    android:fontFamily="@font/lexend_deca_semibold" />
+
+                <FrameLayout
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_badge">
+
+                    <TextView
+                        android:id="@+id/tvInProgressCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="6"
+                        android:textColor="@color/colorPrimary"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/lexend_deca" />
+
+                </FrameLayout>
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvInProgress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:clipToPadding="false"
+                android:paddingHorizontal="22dp"
+                android:orientation="horizontal" />
+
+            <!-- Task Groups Section -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="22dp"
+                android:layout_marginTop="20dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/section_task_groups"
+                    android:textColor="@color/colorTextPrimary"
+                    android:textSize="19sp"
+                    android:fontFamily="@font/lexend_deca_semibold" />
+
+                <FrameLayout
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_badge">
+
+                    <TextView
+                        android:id="@+id/tvGroupsCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="4"
+                        android:textColor="@color/colorPrimary"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/lexend_deca" />
+
+                </FrameLayout>
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvTaskGroups"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:clipToPadding="false"
+                android:paddingHorizontal="22dp"
+                android:nestedScrollingEnabled="false" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</ScrollView>

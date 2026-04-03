@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.zain.todolist.app-mergeDebugResources-46:/layout/item_in_progress.xml",
+        "source": "com.zain.todolist.app-main-49:/layout/item_in_progress.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-mergeDebugResources-46:/layout/item_task.xml",
+        "source": "com.zain.todolist.app-main-49:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-mergeDebugResources-46:/layout/fragment_home.xml",
+        "source": "com.zain.todolist.app-main-49:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-mergeDebugResources-46:/layout/activity_main.xml",
+        "source": "com.zain.todolist.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-mergeDebugResources-46:/layout/item_task_group.xml",
+        "source": "com.zain.todolist.app-main-49:/layout/item_task_group.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-mergeDebugResources-46:/layout/fragment_tasks.xml",
+        "source": "com.zain.todolist.app-main-49:/layout/fragment_tasks.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-mergeDebugResources-46:/layout/activity_add_project.xml",
+        "source": "com.zain.todolist.app-main-49:/layout/activity_add_project.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-mergeDebugResources-46:/layout/item_date_selector.xml",
+        "source": "com.zain.todolist.app-main-49:/layout/item_date_selector.xml"
+    },
+    {
+        "merged": "com.zain.todolist.app-mergeDebugResources-46:/layout/activity_splash.xml",
+        "source": "com.zain.todolist.app-main-49:/layout/activity_splash.xml"
+    }
+]

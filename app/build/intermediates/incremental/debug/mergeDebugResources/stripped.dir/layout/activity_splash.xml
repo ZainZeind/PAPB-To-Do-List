@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <!-- Decorative gradient circles -->
+    <View
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="-15dp"
+        android:layout_marginTop="126dp"
+        android:background="@drawable/bg_fab"
+        android:backgroundTint="#46F07F"
+        android:alpha="0.6" />
+
+    <View
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_gravity="end"
+        android:layout_marginEnd="42dp"
+        android:background="@drawable/bg_fab"
+        android:backgroundTint="#ECF046"
+        android:alpha="0.6" />
+
+    <View
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="end"
+        android:layout_marginEnd="-18dp"
+        android:layout_marginTop="232dp"
+        android:background="@drawable/bg_fab"
+        android:backgroundTint="#2555FF"
+        android:alpha="0.5" />
+
+    <View
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="76dp"
+        android:layout_marginTop="424dp"
+        android:background="@drawable/bg_fab"
+        android:backgroundTint="#46BCF0"
+        android:alpha="0.5" />
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Splash Illustration Area -->
+        <FrameLayout
+            android:layout_width="200dp"
+            android:layout_height="250dp"
+            android:layout_marginTop="100dp">
+
+            <ImageView
+                android:id="@+id/imgIllustration"
+                android:layout_width="160dp"
+                android:layout_height="184dp"
+                android:layout_gravity="center"
+                android:scaleType="fitCenter"
+                android:contentDescription="Task illustration" />
+
+        </FrameLayout>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/splash_title"
+            android:textAlignment="center"
+            android:textColor="@color/colorTextPrimary"
+            android:textSize="24sp"
+            android:fontFamily="@font/lexend_deca_semibold"
+            android:layout_marginTop="24dp" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/splash_subtitle"
+            android:textAlignment="center"
+            android:textColor="@color/colorTextSecondary"
+            android:textSize="14sp"
+            android:fontFamily="@font/lexend_deca"
+            android:layout_marginTop="24dp"
+            android:lineSpacingExtra="4dp"
+            android:paddingHorizontal="40dp" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Let's Start Button -->
+        <FrameLayout
+            android:id="@+id/btnLetsStart"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginHorizontal="32dp"
+            android:layout_marginBottom="40dp"
+            android:background="@drawable/bg_button_primary"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_lets_start"
+                    android:textColor="@color/colorTextWhite"
+                    android:textSize="19sp"
+                    android:fontFamily="@font/lexend_deca_semibold" />
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginStart="8dp"
+                    android:src="@drawable/ic_arrow_right"
+                    android:contentDescription="Start" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+        <!-- Home indicator -->
+        <View
+            android:layout_width="310dp"
+            android:layout_height="5dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_home_indicator" />
+
+    </LinearLayout>
+
+</FrameLayout>
