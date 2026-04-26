@@ -11,22 +11,23 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.LiveData;
-import androidx.lifecycle.Observer;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.zain.todolist.R;
+import com.zain.todolist.data.entity.Project;
 import com.zain.todolist.data.entity.Task;
+import com.zain.todolist.ui.MainActivity;
 import com.zain.todolist.ui.adapter.DateAdapter;
 import com.zain.todolist.ui.adapter.TaskAdapter;
 import com.zain.todolist.ui.viewmodel.HomeViewModel;
 import com.zain.todolist.ui.viewmodel.TasksViewModel;
 import com.zain.todolist.util.DateUtils;
 
-import com.zain.todolist.data.entity.Project;
-
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.concurrent.Executors;
 
 public class TasksFragment extends Fragment {
@@ -57,6 +58,7 @@ public class TasksFragment extends Fragment {
 
         tvEmpty = view.findViewById(R.id.tvEmpty);
 
+        setupClickListeners(view);
         setupDateSelector(view);
         setupFilterTabs(view);
         setupTasksList(view);
@@ -64,6 +66,15 @@ public class TasksFragment extends Fragment {
         // Set initial date to today
         currentDate = DateUtils.getTodayDate();
         loadTasks();
+    }
+
+    private void setupClickListeners(View view) {
+        // Back button → navigate back to Home tab
+        view.findViewById(R.id.btnBack).setOnClickListener(v -> {
+            if (getActivity() instanceof MainActivity) {
+                ((MainActivity) getActivity()).selectTab(R.id.nav_home);
+            }
+        });
     }
 
     private void setupDateSelector(View view) {
@@ -125,11 +136,6 @@ public class TasksFragment extends Fragment {
 
         rvTasks.setLayoutManager(new LinearLayoutManager(getContext()));
         rvTasks.setAdapter(taskAdapter);
-
-        // Load project names for display
-        Executors.newSingleThreadExecutor().execute(() -> {
-            // Will be set when groups are loaded
-        });
     }
 
     private void loadTasks() {
@@ -145,28 +151,21 @@ public class TasksFragment extends Fragment {
         }
 
         currentTasksLiveData.observe(getViewLifecycleOwner(), tasks -> {
-            // Get project names
-            homeViewModel.getInProgressProjects().observe(getViewLifecycleOwner(), projects -> {
-                homeViewModel.getAllGroups().observe(getViewLifecycleOwner(), groups -> {
-                    // Build project names array indexed by project id
-                    int maxId = 0;
-                    for (Task task : tasks) {
-                        if (task.getProjectId() > maxId) maxId = task.getProjectId();
-                    }
+            // Build project name map in background thread to avoid crash
+            Executors.newSingleThreadExecutor().execute(() -> {
+                List<Project> allProjects = homeViewModel.getAllProjectsSync();
+                Map<Integer, String> projectNameMap = new HashMap<>();
+                for (Project p : allProjects) {
+                    projectNameMap.put(p.getId(), p.getName());
+                }
 
-                    String[] projectNames = new String[maxId];
-                    // Fill with project names from projects
-                    for (Project project : projects) {
-                        if (project.getId() <= maxId) {
-                            projectNames[project.getId() - 1] = project.getName();
-                        }
-                    }
-
-                    taskAdapter.setProjectNames(projectNames);
-                    taskAdapter.setTasks(tasks);
-
-                    tvEmpty.setVisibility(tasks.isEmpty() ? View.VISIBLE : View.GONE);
-                });
+                if (getActivity() != null) {
+                    getActivity().runOnUiThread(() -> {
+                        taskAdapter.setProjectNames(projectNameMap);
+                        taskAdapter.setTasks(tasks);
+                        tvEmpty.setVisibility(tasks.isEmpty() ? View.VISIBLE : View.GONE);
+                    });
+                }
             });
         });
     }

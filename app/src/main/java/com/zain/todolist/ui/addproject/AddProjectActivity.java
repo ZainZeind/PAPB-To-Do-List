@@ -53,6 +53,11 @@ public class AddProjectActivity extends AppCompatActivity {
         findViewById(R.id.startDatePicker).setOnClickListener(v -> showDatePicker(tvStartDate));
         findViewById(R.id.endDatePicker).setOnClickListener(v -> showDatePicker(tvEndDate));
 
+        // Change Logo button
+        findViewById(R.id.btnChangeLogo).setOnClickListener(v -> {
+            Toast.makeText(this, "Logo picker coming soon", Toast.LENGTH_SHORT).show();
+        });
+
         // Add project button
         findViewById(R.id.btnAddProject).setOnClickListener(v -> addProject());
 

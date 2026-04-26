@@ -58,4 +58,25 @@ public class HomeViewModel extends AndroidViewModel {
     public int getTotalTaskCountByDate(String date) {
         return repository.getTotalTaskCountByDate(date);
     }
+
+    public List<Project> getAllProjectsSync() {
+        return repository.getAllProjectsSync();
+    }
+
+    /**
+     * Calculate real progress for a task group based on completed/total tasks
+     * across all projects in that group.
+     */
+    public int calculateGroupProgress(int groupId) {
+        List<Project> projects = repository.getAllProjectsSync();
+        int totalTasks = 0;
+        int completedTasks = 0;
+        for (Project p : projects) {
+            if (p.getGroupId() == groupId) {
+                totalTasks += repository.getTaskCountByProject(p.getId());
+                completedTasks += repository.getCompletedTaskCountByProject(p.getId());
+            }
+        }
+        return totalTasks > 0 ? (completedTasks * 100) / totalTasks : 0;
+    }
 }

@@ -37,4 +37,7 @@ public interface ProjectDao {
 
     @Query("SELECT COUNT(*) FROM projects WHERE groupId = :groupId")
     int getProjectCountByGroup(int groupId);
+
+    @Query("SELECT * FROM projects ORDER BY id ASC")
+    List<Project> getAllProjectsSync();
 }

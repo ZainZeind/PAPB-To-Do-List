@@ -14,12 +14,14 @@ import com.zain.todolist.R;
 import com.zain.todolist.data.entity.Task;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.ViewHolder> {
 
     private List<Task> tasks = new ArrayList<>();
-    private String[] projectNames;
+    private Map<Integer, String> projectNameMap = new HashMap<>();
 
     // Category icon background colors
     private final int[] categoryBgColors = {
@@ -34,8 +36,8 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.ViewHolder> {
         notifyDataSetChanged();
     }
 
-    public void setProjectNames(String[] names) {
-        this.projectNames = names;
+    public void setProjectNames(Map<Integer, String> names) {
+        this.projectNameMap = names;
     }
 
     @NonNull
@@ -50,9 +52,9 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.ViewHolder> {
     public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
         Task task = tasks.get(position);
 
-        // Project name
-        String projectName = projectNames != null && task.getProjectId() <= projectNames.length
-                ? projectNames[task.getProjectId() - 1] : "Project";
+        // Project name using HashMap (safe, no crash)
+        String projectName = projectNameMap.containsKey(task.getProjectId())
+                ? projectNameMap.get(task.getProjectId()) : "Project";
         holder.tvProjectName.setText(projectName);
 
         // Task title
@@ -63,6 +65,7 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.ViewHolder> {
 
         // Category dot color
         int colorIndex = (task.getProjectId() - 1) % categoryBgColors.length;
+        if (colorIndex < 0) colorIndex = 0;
         GradientDrawable dotBg = new GradientDrawable();
         dotBg.setColor(categoryBgColors[colorIndex]);
         dotBg.setCornerRadius(14f);

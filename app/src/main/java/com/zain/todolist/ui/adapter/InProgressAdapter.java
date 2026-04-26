@@ -14,12 +14,14 @@ import com.zain.todolist.R;
 import com.zain.todolist.data.entity.Project;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 public class InProgressAdapter extends RecyclerView.Adapter<InProgressAdapter.ViewHolder> {
 
     private List<Project> projects = new ArrayList<>();
-    private String[] groupNames;
+    private Map<Integer, String> groupNameMap = new HashMap<>();
 
     // Background colors for cards
     private final int[] bgColors = {
@@ -42,8 +44,8 @@ public class InProgressAdapter extends RecyclerView.Adapter<InProgressAdapter.Vi
         notifyDataSetChanged();
     }
 
-    public void setGroupNames(String[] names) {
-        this.groupNames = names;
+    public void setGroupNames(Map<Integer, String> names) {
+        this.groupNameMap = names;
     }
 
     @NonNull
@@ -66,9 +68,9 @@ public class InProgressAdapter extends RecyclerView.Adapter<InProgressAdapter.Vi
         cardBg.setCornerRadius(holder.itemView.getContext().getResources().getDimension(R.dimen.radius_lg));
         holder.cardContainer.setBackground(cardBg);
 
-        // Category
-        String category = groupNames != null && project.getGroupId() <= groupNames.length
-                ? groupNames[project.getGroupId() - 1] : "Project";
+        // Category using HashMap (safe, no crash)
+        String category = groupNameMap.containsKey(project.getGroupId())
+                ? groupNameMap.get(project.getGroupId()) : "Project";
         holder.tvCategory.setText(category);
 
         // Title
@@ -76,7 +78,6 @@ public class InProgressAdapter extends RecyclerView.Adapter<InProgressAdapter.Vi
 
         // Progress bar
         ViewGroup.LayoutParams params = holder.progressBar.getLayoutParams();
-        int totalWidth = holder.itemView.getContext().getResources().getDisplayMetrics().widthPixels;
         int cardWidth = (int) (170 * holder.itemView.getContext().getResources().getDisplayMetrics().density);
         params.width = (int) (cardWidth * (project.getProgress() / 100f));
         holder.progressBar.setLayoutParams(params);

@@ -6,6 +6,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -17,13 +18,16 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.zain.todolist.R;
 import com.zain.todolist.data.entity.Project;
 import com.zain.todolist.data.entity.TaskGroup;
+import com.zain.todolist.ui.MainActivity;
 import com.zain.todolist.ui.adapter.InProgressAdapter;
 import com.zain.todolist.ui.adapter.TaskGroupAdapter;
 import com.zain.todolist.ui.viewmodel.HomeViewModel;
 import com.zain.todolist.ui.widget.CircularProgressView;
 import com.zain.todolist.util.DateUtils;
 
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.concurrent.Executors;
 
 public class HomeFragment extends Fragment {
@@ -54,7 +58,29 @@ public class HomeFragment extends Fragment {
 
         setupInProgressList(view);
         setupTaskGroupsList(view);
+        setupClickListeners(view);
         loadProgressData();
+    }
+
+    private void setupClickListeners(View view) {
+        // "View Task" button in banner → navigate to Tasks tab
+        view.findViewById(R.id.btnViewTask).setOnClickListener(v -> {
+            if (getActivity() instanceof MainActivity) {
+                ((MainActivity) getActivity()).selectTab(R.id.nav_calendar);
+            }
+        });
+
+        // Banner card click → also navigate to Tasks
+        view.findViewById(R.id.bannerCard).setOnClickListener(v -> {
+            if (getActivity() instanceof MainActivity) {
+                ((MainActivity) getActivity()).selectTab(R.id.nav_calendar);
+            }
+        });
+
+        // Notification bell click
+        view.findViewById(R.id.imgProfile).setOnClickListener(v -> {
+            Toast.makeText(getContext(), "Profile", Toast.LENGTH_SHORT).show();
+        });
     }
 
     private void setupInProgressList(View view) {
@@ -70,11 +96,11 @@ public class HomeFragment extends Fragment {
 
             // Get group names for display
             viewModel.getAllGroups().observe(getViewLifecycleOwner(), groups -> {
-                String[] names = new String[groups.size()];
-                for (int i = 0; i < groups.size(); i++) {
-                    names[i] = groups.get(i).getName();
+                Map<Integer, String> groupNameMap = new HashMap<>();
+                for (TaskGroup g : groups) {
+                    groupNameMap.put(g.getId(), g.getName());
                 }
-                inProgressAdapter.setGroupNames(names);
+                inProgressAdapter.setGroupNames(groupNameMap);
                 inProgressAdapter.notifyDataSetChanged();
             });
         });
@@ -91,7 +117,7 @@ public class HomeFragment extends Fragment {
             taskGroupAdapter.setGroups(groups);
             tvGroupsCount.setText(String.valueOf(groups.size()));
 
-            // Load task counts and progress in background
+            // Load task counts and REAL progress in background
             Executors.newSingleThreadExecutor().execute(() -> {
                 int[] counts = new int[groups.size()];
                 int[] progress = new int[groups.size()];
@@ -99,8 +125,8 @@ public class HomeFragment extends Fragment {
                 for (int i = 0; i < groups.size(); i++) {
                     TaskGroup group = groups.get(i);
                     counts[i] = viewModel.getProjectCountByGroup(group.getId());
-                    // Simulate progress based on group position
-                    progress[i] = getProgressForGroup(i);
+                    // Calculate REAL progress from database
+                    progress[i] = viewModel.calculateGroupProgress(group.getId());
                 }
 
                 if (getActivity() != null) {
@@ -112,11 +138,6 @@ public class HomeFragment extends Fragment {
                 }
             });
         });
-    }
-
-    private int getProgressForGroup(int index) {
-        int[] defaultProgress = {70, 52, 87, 45};
-        return index < defaultProgress.length ? defaultProgress[index] : 50;
     }
 
     private void loadProgressData() {

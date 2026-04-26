@@ -2,9 +2,8 @@ package com.zain.todolist.ui;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.view.MenuItem;
+import android.widget.Toast;
 
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 
@@ -43,10 +42,12 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(new Intent(this, AddProjectActivity.class));
                 return false; // don't select this tab
             } else if (id == R.id.nav_groups) {
-                loadFragment(new HomeFragment()); // Reuse home for now
+                // Show Home with Task Groups visible
+                loadFragment(new HomeFragment());
+                Toast.makeText(this, "Task Groups", Toast.LENGTH_SHORT).show();
                 return true;
             } else if (id == R.id.nav_profile) {
-                loadFragment(new HomeFragment()); // Reuse home for now
+                Toast.makeText(this, "Profile feature coming soon", Toast.LENGTH_SHORT).show();
                 return true;
             }
             return false;
@@ -63,5 +64,13 @@ public class MainActivity extends AppCompatActivity {
                 .beginTransaction()
                 .replace(R.id.fragmentContainer, fragment)
                 .commit();
+    }
+
+    /**
+     * Navigate to a specific tab programmatically.
+     * Called from Fragments (e.g., HomeFragment "View Task" → Tasks tab).
+     */
+    public void selectTab(int menuItemId) {
+        bottomNav.setSelectedItemId(menuItemId);
     }
 }

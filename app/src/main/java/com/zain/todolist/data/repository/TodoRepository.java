@@ -97,4 +97,8 @@ public class TodoRepository {
     public int getCompletedTaskCountByProject(int projectId) {
         return taskDao.getCompletedTaskCountByProject(projectId);
     }
+
+    public List<Project> getAllProjectsSync() {
+        return projectDao.getAllProjectsSync();
+    }
 }
